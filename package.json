@@ -1,0 +1,39 @@
+{
+  "name": "screenpen",
+  "version": "9.0.0",
+  "description": "Menu bar screen annotation tool, like Zoom's annotate toolbar",
+  "main": "main.js",
+  "author": "ScreenPen",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --mac dir --x64"
+  },
+  "build": {
+    "appId": "com.example.screenpen",
+    "productName": "ScreenPen",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "toolbar.html",
+      "toolbar.js",
+      "overlay.html",
+      "overlay.js",
+      "assets/**/*"
+    ],
+    "mac": {
+      "icon": "assets/icon.png",
+      "identity": null,
+      "category": "public.app-category.productivity",
+      "extendInfo": {
+        "LSUIElement": true
+      }
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.6.1",
+    "electron-builder": "^26.18.0"
+  }
+}
